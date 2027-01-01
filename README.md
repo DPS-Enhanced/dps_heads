@@ -1,3 +1,3 @@
 # dps_heads
 
-Replacement head models for the DPS Enhanced server. Private.
+Replacement head models for the DPS Enhanced server. 
