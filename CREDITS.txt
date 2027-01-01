@@ -1,0 +1,8 @@
+Heads in this resource are free mods by their makers. Not for sale. Not edited: only converted to the Enhanced file format with Cfx Alchemist.
+
+- NewHeadsv3 (gta5-mods): women's heads 0 2 4 5 6 24 27 30 33 34 35 44, men's heads 1 2 3 4 6 10 24 30 34 44.
+- Sunset Customs (discord.gg/sunsetcustoms): women's head 45.
+
+Must start AFTER xtxvxtx_body_remastered_v2 in server.cfg, so these heads are the ones used.
+Left out: The Lotus Freebie 2 (same slot as Sunset Customs, women's head 45) and the NewHeadsv3 beard and face paint textures.
+Added 2027-01-01.
